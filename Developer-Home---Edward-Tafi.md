@@ -4,7 +4,7 @@
 
 Edward Tafi – P2446677
 
-**What is my Role? **
+****What is my Role? ****
 
 •	My role within my groups system is the Developer Role. This role makes me responsible for developing/creating code for the system, the code I contribute should be able to connect efficiently to my fellow Developers (Mohamed Outeh and Anil Dosanjh) code and the system areas they developed.
 
